@@ -1,0 +1,21 @@
+* {
+    text-align: center;
+}
+.list {
+    background-color: lightblue;
+    color: green;
+}
+img {
+    display: block;
+    margin: 10px auto 0 auto;
+    height: 300px;
+    width: auto;
+}
+.homelink {
+    text-align: right;
+    display: block;
+}
+span {
+    display: inline;
+    background-color: yellow;
+}
